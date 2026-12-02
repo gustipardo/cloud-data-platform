@@ -632,3 +632,5 @@ resource "aws_sns_topic" "alerts" {
 # TODO: Add backup strategy for DynamoDB
 
 # TODO: Add backup strategy for DynamoDB
+
+# NOTE: Evaluate Graviton-based Lambda for cost savings

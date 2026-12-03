@@ -721,3 +721,7 @@ aws lambda invoke --function-name data-pipeline-processor-dev \
 ### 2026-11-27 19:54:24
 
 - Reviewed CloudWatch Logs Insights queries for debugging
+
+### 2026-12-03 20:16:15
+
+- Tested batch processing with SQS FIFO queue

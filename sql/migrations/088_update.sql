@@ -1,5 +1,5 @@
 -- Migration 088
--- Generated: 2026-08-25
+-- Generated: 2026-12-03
 
 CREATE INDEX IF NOT EXISTS idx_events_user_type_88
     ON analytics.events (user_id, event_type)

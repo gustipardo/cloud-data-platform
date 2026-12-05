@@ -725,3 +725,7 @@ aws lambda invoke --function-name data-pipeline-processor-dev \
 ### 2026-12-03 20:16:15
 
 - Tested batch processing with SQS FIFO queue
+
+### 2026-12-05 02:02:21
+
+- Explored Step Functions for complex event workflows

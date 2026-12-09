@@ -729,3 +729,7 @@ aws lambda invoke --function-name data-pipeline-processor-dev \
 ### 2026-12-05 02:02:21
 
 - Explored Step Functions for complex event workflows
+
+### 2026-12-09 01:19:32
+
+- Reviewed DynamoDB capacity metrics, current usage within limits

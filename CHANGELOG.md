@@ -387,3 +387,5 @@ All notable changes to this project will be documented in this file.
 - Optimize DynamoDB batch write operations
 
 - Update dependency versions
+
+- Add data quality checks

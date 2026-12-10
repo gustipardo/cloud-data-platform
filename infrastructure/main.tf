@@ -640,3 +640,5 @@ resource "aws_sns_topic" "alerts" {
 # TODO: Add backup strategy for DynamoDB
 
 # TODO: Implement cross-region replication
+
+# TODO: Add VPC endpoint for S3

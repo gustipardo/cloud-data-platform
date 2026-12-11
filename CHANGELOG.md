@@ -389,3 +389,5 @@ All notable changes to this project will be documented in this file.
 - Update dependency versions
 
 - Add data quality checks
+
+- Improve error message formatting

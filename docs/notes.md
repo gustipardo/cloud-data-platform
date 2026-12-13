@@ -741,3 +741,7 @@ aws lambda invoke --function-name data-pipeline-processor-dev \
 ### 2026-12-12 10:16:03
 
 - Benchmarked JSON vs Parquet for S3 storage
+
+### 2026-12-13 05:58:31
+
+- Reviewed DynamoDB capacity metrics, current usage within limits

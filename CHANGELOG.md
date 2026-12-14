@@ -395,3 +395,5 @@ All notable changes to this project will be documented in this file.
 - Improve API response caching
 
 - Refactor event transformation pipeline
+
+- Update Lambda runtime configuration

@@ -405,3 +405,5 @@ All notable changes to this project will be documented in this file.
 - Improve API response caching
 
 - Optimize DynamoDB batch write operations
+
+- Refactor event transformation pipeline

@@ -413,3 +413,5 @@ All notable changes to this project will be documented in this file.
 - Update Lambda runtime configuration
 
 - Add request validation middleware
+
+- Add request validation middleware

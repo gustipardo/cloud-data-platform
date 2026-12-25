@@ -662,3 +662,5 @@ resource "aws_sns_topic" "alerts" {
 # TODO: Add WAF integration for API Gateway
 
 # TODO: Add backup strategy for DynamoDB
+
+# NOTE: Evaluate Graviton-based Lambda for cost savings

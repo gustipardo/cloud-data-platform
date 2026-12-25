@@ -753,3 +753,7 @@ aws lambda invoke --function-name data-pipeline-processor-dev \
 ### 2026-12-24 17:41:17
 
 - Tested batch processing with SQS FIFO queue
+
+### 2026-12-25 23:31:57
+
+- Investigated cold start optimization with provisioned concurrency

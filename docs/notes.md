@@ -761,3 +761,7 @@ aws lambda invoke --function-name data-pipeline-processor-dev \
 ### 2026-12-26 16:49:44
 
 - Analyzed error patterns, most failures are transient
+
+### 2026-12-26 16:50:04
+
+- Reviewed DynamoDB capacity metrics, current usage within limits

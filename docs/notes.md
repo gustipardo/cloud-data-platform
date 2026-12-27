@@ -765,3 +765,7 @@ aws lambda invoke --function-name data-pipeline-processor-dev \
 ### 2026-12-26 16:50:04
 
 - Reviewed DynamoDB capacity metrics, current usage within limits
+
+### 2026-12-27 23:12:42
+
+- Evaluated EventBridge Pipes as alternative to S3 notifications
